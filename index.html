@@ -434,6 +434,67 @@
             letter-spacing: 0.05em;
         }
 
+
+/* =========================================
+   PESTAÑA PERFIL
+   ========================================= */
+
+.profile-layout{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    min-height:80vh;
+}
+
+.profile-left{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.profile-image{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid #8A2BE2;
+    box-shadow:0 0 30px rgba(138,43,226,.45);
+}
+
+.profile-right{
+    flex:2;
+    color:white;
+}
+
+.profile-right h2{
+    font-size:2.2rem;
+    margin-bottom:20px;
+}
+
+.profile-right p{
+    line-height:1.8;
+    font-size:1.05rem;
+    margin-bottom:18px;
+}
+
+.profile-right ul{
+    padding-left:20px;
+}
+
+.profile-right li{
+    margin:10px 0;
+}
+
+
+
+
+
+
+
         /* =========================================
            8. SECCIÓN 2: MÚSICA & VIDEOS 
            ========================================= */
@@ -1001,6 +1062,8 @@ translateY(-12px);
         <!-- EDITAR TEXTO AQUI: Textos del menú de navegación superior -->
         <button class="nav-link logo-btn" data-target="tab-hero">XGATOV😼</button>
         <button class="nav-link active" data-target="tab-hero">Inicio</button>
+        <!-- NUEVO BOTÓN --> 
+         <button class="nav-link" data-target="tab-profile">Perfil</button>
         <button class="nav-link" data-target="tab-music">Música</button>
         <button class="nav-link" data-target="tab-network">Amigos</button>
         <button class="nav-link" data-target="tab-photos">Fotos</button>        
@@ -1037,7 +1100,7 @@ translateY(-12px);
                     <div class="hero-text-block">
                         <div id="quote-content" class="fade-text">
                             <!-- NOTA: Las frases de este fade se editan en el JS de abajo, no aquí -->
-                            <p class="hero-subtitle" id="quote-title">Cuando te conoci, entendi que el amor verdadero no se busca.</p>
+                            <p class="hero-subtitle" id="quote-title">el silencio aveces es la mejor respuesta .</p>
                             <p class="hero-description" id="quote-desc"></p>
                         </div>
                     </div>
@@ -1058,7 +1121,7 @@ translateY(-12px);
                 <div class="hero-visuals" style="flex-direction: column; gap: 1.5rem;">
                     <div class="v-main js-parallax" data-depth="0.05">
                         <!-- EDITAR TEXTO AQUI: Video principal de inicio -->
-                        <video src="video123.mp4" autoplay loop muted playsinline></video>
+                        <video src="video333.mp4" autoplay loop muted playsinline></video>
                     </div>
                     </div>
                     
@@ -1097,6 +1160,57 @@ translateY(-12px);
         </div> <!-- hero-visuals -->
 </div> <!-- hero-layout -->
 </div><!-- tab-hero -->
+
+
+<!-- PESTAÑA PERFIL -->
+<div class="tab-content" id="tab-profile">
+
+    <div class="profile-layout">
+
+        <!-- FOTO -->
+        <div class="profile-left">
+
+            <img src="mi-foto.png" alt="Mi Foto" class="profile-image">
+
+        </div>
+
+        <!-- INFORMACIÓN -->
+        <div class="profile-right">
+
+            <h2>🌸✨ Sobre mí ✨🌸</h2>
+
+            <p>
+                ¡Hola! Soy <strong>ROSE</strong>, una chica súper alegre.
+                🌈 Siempre trato de ver el lado bonito de la vida
+                y regalar una sonrisa a quienes me rodean. 💖
+            </p>
+
+            <p>
+                Me encanta conocer personas, hacer nuevas amistades y 
+                compartir momentos llenos de risas, respeto y buena vibra. 🤗💕
+            </p>
+
+            <p>
+                💪 Creo que con esfuerzo, dedicación y una actitud
+                positiva se pueden cumplir los sueños. Nunca dejo
+                de dar lo mejor de mí y siempre busco aprender algo nuevo. 🌟📚
+            </p>
+
+            <h3>Mis hobbies</h3>
+
+            <ul>
+                <li>💖 AMO A MI GATO</li>
+                <li>🎸 Rock</li>
+                <li>🎮 Videojuegos</li>
+                <li>🎌 Anime</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
 
         <!-- PESTAÑA 2: MÚSICA -->
         <div class="tab-content" id="tab-music">
@@ -1184,7 +1298,7 @@ translateY(-12px);
 
                      </a>
                     <a href="https://xat.me/xgatov" target="_blank" class="btn-secondary friend-btn">
-                        <img src="avatar-gato.jpg" alt="Avatar" class="friend-avatar">
+                        <img src="avatar-gato.png" alt="Avatar" class="friend-avatar">
                         GATO VOLADOR
                     </a>
 
@@ -1489,9 +1603,9 @@ audio.volume = volumeSlider.value;
             // --- 6. QUOTES SYSTEM (FADE IN/OUT) ---
             // EDITAR TEXTO AQUI: Las frases que se alternan con efecto FADE
         const heroQuotes = [
-    { title: "La sinceridad es el reflejo de un corazón transparente; genera confianza y fortalece cada relación.", desc: "" },
-    { title: "La amistad es un tesoro que se construye con respeto, apoyo y momentos compartidos a lo largo del tiempo..", desc: "" },
-    { title: "El orgullo puede impulsar grandes logros cuando se basa en el esfuerzo, pero también requiere humildad para mantener el equilibrio..", desc: "" } // ← añadida
+    { title: "Nunca ames a alguien que te haga sentir ordinario.", desc: "" },
+    { title: "tu eres la persona mas genial del mundo.", desc: "" },
+    { title: "solo triunfa el que soporta el proceso..", desc: "" } // ← añadida
 ];
 
 let currentQuote = 0;
